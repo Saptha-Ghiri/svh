@@ -1,0 +1,218 @@
+.workshops-page {
+  padding-top: 80px;
+}
+
+.page-hero {
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.page-hero h1 {
+  font-size: 3rem;
+  color: var(--text-dark);
+  margin-top: 15px;
+}
+
+/* Featured Workshop */
+.featured-workshop {
+  background: var(--bg-white);
+}
+
+.featured-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.featured-description {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: var(--text-light);
+  margin-bottom: 40px;
+}
+
+.featured-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.stat-item {
+  background: var(--accent-color);
+  padding: 30px 20px;
+  border-radius: var(--border-radius);
+  text-align: center;
+}
+
+.stat-item .stat-value {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 8px;
+}
+
+.stat-item .stat-label {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--text-light);
+}
+
+/* Workshop Types */
+.workshop-types {
+  background: var(--bg-light);
+}
+
+.workshops-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.workshop-card {
+  background: var(--bg-white);
+  padding: 40px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.workshop-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.workshop-card h3 {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid var(--accent-color);
+}
+
+.workshop-card ul {
+  list-style: none;
+}
+
+.workshop-card li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 15px;
+  color: var(--text-light);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.workshop-card li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--secondary-color);
+  font-weight: bold;
+}
+
+/* Booking Section */
+.booking-section {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  text-align: center;
+}
+
+.booking-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.booking-content h2 {
+  color: var(--text-white);
+  font-size: 2.25rem;
+  margin-bottom: 20px;
+}
+
+.booking-content p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.15rem;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.booking-section .btn-primary {
+  background: var(--text-white);
+  color: var(--primary-color);
+}
+
+.booking-section .btn-primary:hover {
+  background: var(--secondary-color);
+  color: var(--text-dark);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .workshops-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-hero {
+    padding: 60px 0;
+  }
+
+  .page-hero h1 {
+    font-size: 2.25rem;
+  }
+
+  .featured-stats {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .stat-item {
+    padding: 20px;
+  }
+
+  .stat-item .stat-value {
+    font-size: 1.75rem;
+  }
+
+  .workshop-card {
+    padding: 30px;
+  }
+
+  .booking-content h2 {
+    font-size: 1.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .workshops-page {
+    padding-top: 70px;
+  }
+
+  .page-hero {
+    padding: 50px 0;
+  }
+
+  .page-hero h1 {
+    font-size: 1.85rem;
+  }
+
+  .featured-description {
+    font-size: 1.05rem;
+  }
+
+  .workshop-card {
+    padding: 25px 20px;
+  }
+
+  .workshop-card h3 {
+    font-size: 1.25rem;
+  }
+
+  .booking-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .booking-content p {
+    font-size: 1rem;
+  }
+}

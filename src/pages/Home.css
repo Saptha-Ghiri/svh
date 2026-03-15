@@ -1,0 +1,91 @@
+.home {
+  overflow-x: hidden;
+}
+
+/* Microgreens Preview Section */
+.microgreens-preview {
+  background: var(--bg-white);
+}
+
+/* Triple Burden Section */
+.bg-light {
+  background: var(--bg-light);
+}
+
+.triple-burden .number-card {
+  background: var(--bg-white);
+}
+
+/* Vision Section */
+.vision-section {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  color: var(--text-white);
+}
+
+.vision-content {
+  max-width: 800px;
+}
+
+.vision-section .section-tag {
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--text-white);
+}
+
+.vision-section .section-title {
+  color: var(--text-white);
+}
+
+.vision-text {
+  font-size: 1.35rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 40px;
+}
+
+.mission-title {
+  font-size: 1.5rem;
+  color: var(--text-white);
+  margin-bottom: 20px;
+}
+
+.mission-list {
+  list-style: none;
+}
+
+.mission-list li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+}
+
+.mission-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--secondary-color);
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .vision-text {
+    font-size: 1.15rem;
+  }
+
+  .mission-list li {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .vision-text {
+    font-size: 1.05rem;
+  }
+
+  .mission-title {
+    font-size: 1.3rem;
+  }
+}

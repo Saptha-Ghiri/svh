@@ -1,0 +1,137 @@
+.microgreens-page {
+  padding-top: 80px;
+}
+
+.page-hero {
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.page-hero h1 {
+  font-size: 3rem;
+  color: var(--text-dark);
+  margin-top: 15px;
+}
+
+/* Intro Content */
+.intro-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.intro-text {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: var(--text-light);
+}
+
+/* Advantages Section */
+.advantages-section {
+  background: var(--bg-light);
+}
+
+/* Challenges Section */
+.challenges-section {
+  background: var(--bg-white);
+}
+
+/* Benefits Section */
+.benefits-section {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+}
+
+.benefits-section .section-tag {
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--text-white);
+}
+
+.benefits-section .section-title {
+  color: var(--text-white);
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.benefit-item {
+  text-align: center;
+  padding: 40px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: var(--border-radius);
+  backdrop-filter: blur(10px);
+}
+
+.benefit-number {
+  display: block;
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--secondary-color);
+  margin-bottom: 10px;
+}
+
+.benefit-label {
+  display: block;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .page-hero {
+    padding: 60px 0;
+  }
+
+  .page-hero h1 {
+    font-size: 2.25rem;
+  }
+
+  .intro-text {
+    font-size: 1.1rem;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .benefit-item {
+    padding: 30px 15px;
+  }
+
+  .benefit-number {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .microgreens-page {
+    padding-top: 70px;
+  }
+
+  .page-hero {
+    padding: 50px 0;
+  }
+
+  .page-hero h1 {
+    font-size: 1.85rem;
+  }
+
+  .benefit-number {
+    font-size: 2rem;
+  }
+
+  .benefit-label {
+    font-size: 0.9rem;
+  }
+}

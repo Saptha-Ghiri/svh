@@ -1,0 +1,65 @@
+.section-header {
+  margin-bottom: 50px;
+}
+
+.section-header.centered {
+  text-align: center;
+}
+
+.section-header.centered .section-description {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2d5a27;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  background: #e8f5e9;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1a1a1a;
+  line-height: 1.2;
+}
+
+.section-description {
+  font-size: 1.15rem;
+  color: #444444;
+  max-width: 700px;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .section-header {
+    margin-bottom: 40px;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .section-description {
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 1.65rem;
+  }
+
+  .section-tag {
+    font-size: 0.75rem;
+    padding: 6px 12px;
+  }
+}
